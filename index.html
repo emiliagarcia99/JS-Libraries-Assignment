@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dream Escape Japan</title>
+
+  <!-- AOS CSS -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+  <!-- Lightbox2 CSS -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/css/lightbox.min.css" rel="stylesheet">
+
+  <!-- Leaflet CSS -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <!-- 
+  JavaScript Libraries Used:
+  1. AOS - Animate On Scroll
+  2. Lightbox2 - Image gallery lightbox
+  3. Chart.js - Travel budget chart
+  4. Leaflet.js - Interactive map
+  -->
+
+  <header class="hero">
+    <nav class="navbar">
+      <h1>Dream Escape</h1>
+      <ul>
+        <li><a href="#destinations">Destinations</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#budget">Budget</a></li>
+        <li><a href="#map">Map</a></li>
+      </ul>
+    </nav>
+
+    <section class="hero-content" data-aos="fade-up">
+      <p class="tagline">Japan Travel Guide</p>
+      <h2>Plan your dream trip to Japan</h2>
+      <p>
+        Explore beautiful temples, neon cities, peaceful gardens, and unforgettable food experiences.
+      </p>
+      <a href="#destinations" class="btn">Explore Now</a>
+    </section>
+  </header>
+
+  <main>
+    <section id="destinations" class="section">
+      <div class="section-title" data-aos="fade-up">
+        <p>Where to go</p>
+        <h2>Featured Destinations</h2>
+      </div>
+
+      <div class="cards">
+        <article class="card" data-aos="fade-up">
+          <img src="https://images.unsplash.com/photo-1540959733332-eab4deabeeaf" alt="Tokyo city">
+          <div>
+            <h3>Tokyo</h3>
+            <p>A futuristic city full of fashion, food, lights, shopping, and culture.</p>
+          </div>
+        </article>
+
+        <article class="card" data-aos="fade-up" data-aos-delay="100">
+          <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e" alt="Kyoto temple">
+          <div>
+            <h3>Kyoto</h3>
+            <p>Traditional temples, bamboo forests, peaceful shrines, and historic streets.</p>
+          </div>
+        </article>
+
+        <article class="card" data-aos="fade-up" data-aos-delay="200">
+          <img src="https://images.unsplash.com/photo-1590559899731-a382839e5549" alt="Osaka at night">
+          <div>
+            <h3>Osaka</h3>
+            <p>A fun city known for street food, nightlife, shopping, and friendly energy.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="gallery" class="section gallery-section">
+      <div class="section-title" data-aos="fade-up">
+        <p>Travel moments</p>
+        <h2>Photo Gallery</h2>
+      </div>
+
+      <div class="gallery">
+        <a href="https://images.unsplash.com/photo-1524413840807-0c3cb6fa808d" data-lightbox="japan" data-title="Japan street view">
+          <img src="https://images.unsplash.com/photo-1524413840807-0c3cb6fa808d" alt="Japan street">
+        </a>
+
+        <a href="https://images.unsplash.com/photo-1526481280693-3bfa7568e0f3" data-lightbox="japan" data-title="Mount Fuji">
+          <img src="https://images.unsplash.com/photo-1526481280693-3bfa7568e0f3" alt="Mount Fuji">
+        </a>
+
+        <a href="https://images.unsplash.com/photo-1478436127897-769e1b3f0f36" data-lightbox="japan" data-title="Cherry blossoms">
+          <img src="https://images.unsplash.com/photo-1478436127897-769e1b3f0f36" alt="Cherry blossoms">
+        </a>
+
+        <a href="https://images.unsplash.com/photo-1554797589-7241bb691973" data-lightbox="japan" data-title="Japanese temple">
+          <img src="https://images.unsplash.com/photo-1554797589-7241bb691973" alt="Japanese temple">
+        </a>
+      </div>
+    </section>
+
+    <section id="budget" class="section budget-section">
+      <div class="section-title" data-aos="fade-up">
+        <p>Trip planning</p>
+        <h2>Estimated Travel Budget</h2>
+      </div>
+
+      <div class="chart-box" data-aos="zoom-in">
+        <canvas id="budgetChart"></canvas>
+      </div>
+    </section>
+
+    <section id="map" class="section map-section">
+      <div class="section-title" data-aos="fade-up">
+        <p>Interactive map</p>
+        <h2>Explore Japan</h2>
+      </div>
+
+      <div id="travelMap" data-aos="fade-up"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Dream Escape Japan Travel Guide | Development and Emerging Technologies
+</p>
+  </footer>
+
+  <!-- AOS JS -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+  <!-- Lightbox2 JS -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/js/lightbox-plus-jquery.min.js"></script>
+
+  <!-- Chart.js -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+  <!-- Leaflet JS -->
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+  <!-- Custom JS -->
+  <script src="script.js"></script>
+</body>
+</html>
